@@ -1,0 +1,28 @@
+# Rust / Cargo 构建产物
+/target/
+**/*.rs.bk
+*.pdb
+
+# 前端依赖与构建产物（dist/index.html 由 npm run build 生成，编译 DLL 前需先构建）
+/ui/node_modules/
+/ui/dist/
+/ui/.vite/
+
+# 本地抓包输出（可能含账号信息，绝不提交）
+*.jsonl
+*-tx.bin
+*-rx.bin
+*.dmp
+
+# 日志与临时文件
+*.log
+/tmp/
+/temp/
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
